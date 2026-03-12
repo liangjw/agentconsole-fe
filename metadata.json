@@ -1,0 +1,5 @@
+{
+  "name": "AgentCluster (智能代理集群)",
+  "description": "一个包含智能代理、沙箱环境、工作空间、技能插件和记忆体系统的智能代理集群平台。",
+  "requestFramePermissions": []
+}
